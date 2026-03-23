@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**DiegoRomCor/DiegoRomCor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mi name is **Diego Romero Corvera**, I am a Software Developer Undergrad studing in Tecnologico de Monterrey Campus Guadalajara (ITESM), I have been programming since I am 11 years old.
 
-Here are some ideas to get you started:
+**Technologies and languages:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Gin framework (Go)
+- React
+- Angular
+- Python
+- C++
+- C
+- C#
+- Java
+- JavaScript
+- SQL
+- NoSQL
+
+**Social Media:**
+- Linkedin: www.linkedin.com/in/diego-romcor
